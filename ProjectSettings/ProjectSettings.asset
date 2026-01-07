@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: 456a3ba7e9326004a934e946e0a50235
+  productGUID: 39e85d10735742e40bfd85abb30328bc
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: 114VRHW5-51231132-YLHui
+  productName: CL
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -773,14 +773,14 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: 114VRHW5-51231132-YLHui
+  metroPackageName: CL
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: 114VRHW5-51231132-YLHui
+  metroApplicationDescription: CL
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -850,10 +850,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: a62059c8-abfd-4324-8c9f-3d8ca9b48e9d
+  cloudProjectId: 8cedbd66-aaf9-48b6-a4b3-775ceee491bc
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 114VRHW5-51231132-YLHui
+  projectName: CL
   organizationId: huiiiiiiiiiii
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
